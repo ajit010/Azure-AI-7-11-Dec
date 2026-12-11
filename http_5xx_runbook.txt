@@ -1,0 +1,10 @@
+HTTP 5xx Incident Management Runbook
+Trigger: Investigate when HTTP 5xx errors exceed 5% of requests for 5 minutes (example threshold).
+HTTP 500: Check application logs, exceptions, configuration changes and recent deployments.
+HTTP 502: Check gateway logs, backend health, upstream connectivity and load balancer targets.
+HTTP 503: Check service availability, CPU, memory, capacity and maintenance status.
+HTTP 504: Check upstream latency, database performance, dependency health and timeout settings.
+Triage: Identify affected services, endpoints, regions, error rates and customer impact; create an incident ticket.
+Mitigation: Escalate to the service owner; follow approved rollback, scaling or failover procedures as appropriate.
+Recovery: Verify error rates, latency, health checks and successful customer transactions before closing the incident.
+Post-incident: Document the timeline, root cause, resolution and preventive actions with assigned owners.
