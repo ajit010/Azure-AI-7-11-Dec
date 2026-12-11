@@ -1,0 +1,5 @@
+When an application returns HTTP 503,
+check pod readiness, service endpoints,
+application logs and backend database
+connectivity. Do not restart production
+workloads without approval.

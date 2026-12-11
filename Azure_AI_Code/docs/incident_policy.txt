@@ -1,0 +1,4 @@
+Critical P1 incidents must be acknowledged
+within 15 minutes. The operations team
+must notify the incident manager and
+initiate the escalation process.

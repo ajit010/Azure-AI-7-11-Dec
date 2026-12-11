@@ -1,0 +1,4 @@
+Production databases must be backed up
+every 6 hours. Backups are retained for
+35 days. Recovery tests must be performed
+every month.
